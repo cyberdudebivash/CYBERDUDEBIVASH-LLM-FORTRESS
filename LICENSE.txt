@@ -1,0 +1,65 @@
+CYBERDUDEBIVASH LICENSE
+Proprietary Commercial License Agreement
+Version 1.0 – March 2026
+Copyright © 2026 Bivash Kumar (CyberdudeBivash). All rights reserved.
+This License Agreement (“License”) governs the use of the software, source code, documentation, models, tools, and any associated materials (collectively, the “Software”) developed and owned by Bivash Kumar, operating under the brand CYBERDUDEBIVASH (“Licensor”).
+By downloading, installing, accessing, using, copying, or otherwise interacting with the Software, you (“Licensee”) agree to be bound by the terms of this License. If you do not agree, you must not use the Software in any way.
+1. Grant of License
+Subject to strict compliance with all terms of this License, Licensor grants Licensee a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to:
+
+Use the Software internally for personal or single-company business purposes only.
+Install and run the Software on Licensee’s own hardware, virtual machines, or cloud infrastructure.
+Make necessary backup copies solely for disaster recovery or archival purposes.
+
+2. Restrictions
+Licensee shall not, and shall not permit any third party to:
+
+Distribute, sell, rent, lease, lend, sublicense, or otherwise transfer the Software or any portion thereof.
+Host the Software publicly or provide access to it as a service (SaaS) without a separate written commercial hosting agreement from Licensor.
+Reverse engineer, decompile, disassemble, or attempt to derive the source code or underlying ideas of the Software (except to the extent expressly permitted by mandatory applicable law).
+Remove, alter, obscure, or modify any copyright, trademark, proprietary, or confidentiality notices contained in the Software.
+Use the Software to develop, market, or offer any competing product or service.
+Use the Software in any manner that violates applicable laws, regulations, or third-party rights.
+
+3. Intellectual Property
+The Software is and remains the exclusive property of Licensor. All title, copyright, trademark, patent, trade secret, and other intellectual property rights in and to the Software are and shall remain vested in Licensor.
+The brand names CYBERDUDEBIVASH, AgentGuard Pro, ViralShock AI, LLM Fortress, and any associated logos are trademarks of Licensor and may not be used without express written permission except as strictly required to identify the licensed Software.
+4. Payment & Activation
+Use of the Software is permitted only after:
+
+Licensee has purchased a valid license through an official channel (Gumroad, direct invoice, or other authorized platform).
+Licensee has received a valid license key or access token (where applicable).
+All applicable fees (one-time, subscription, setup, customization, or enterprise licensing) have been paid in full.
+
+Tampering with, bypassing, or disabling any license validation, metering, or activation mechanism constitutes material breach.
+5. Subscription & Metering (where applicable)
+For subscription-based or metered licenses:
+
+Usage is tracked and billed according to the purchased tier.
+Failure to maintain an active subscription terminates all rights immediately.
+Overage fees apply at the rate specified at time of purchase.
+
+6. Termination
+This License terminates automatically and immediately upon:
+
+Breach of any term of this License.
+Expiration or non-renewal of a subscription (if applicable).
+Licensee’s insolvency, bankruptcy, or cessation of business.
+
+Upon termination, Licensee must immediately cease all use of the Software and destroy or return all copies in its possession.
+7. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET LICENSEE’S REQUIREMENTS, OPERATE WITHOUT ERROR, OR BE SECURE AGAINST ALL THREATS.
+8. Limitation of Liability
+IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS, DATA, GOODWILL, OR BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO THE USE OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+Licensor’s total aggregate liability shall not exceed the total amount actually paid by Licensee to Licensor under this License in the twelve (12) months preceding the claim.
+9. Governing Law & Jurisdiction
+This License is governed by the laws of India, without regard to conflict of law principles. Any dispute arising out of or related to this License shall be subject to the exclusive jurisdiction of the courts located in Bengaluru, Karnataka, India.
+10. Entire Agreement
+This License constitutes the entire agreement between the parties and supersedes all prior or contemporaneous understandings, whether written or oral, relating to the subject matter.
+For licensing inquiries, enterprise agreements, custom deployments, or support:
+Email: bivash@cyberdudebivash.com
+X / Twitter: @CyberdudeBivash
+Signed (digital acceptance):
+Bivash Kumar (CyberdudeBivash)
+Bhubaneswar, Karnataka, India
+March 10, 2026
